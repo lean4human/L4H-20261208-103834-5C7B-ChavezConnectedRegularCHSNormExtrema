@@ -9,5 +9,39 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261208-103834-5C7B-ChavezConnectedRegularCHSNormExtrema",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $n\\ge 3$ and $m\\ge 1$ be integers. For a simple graph $G$ on $n$ vertices, let $\\lambda_1(G),\\ldots,\\lambda_n(G)$ be the real eigenvalues of its adjacency matrix, counted with multiplicity, and let $h_{2m}$ be the complete homogeneous symmetric polynomial of degree $2m$. Define the CHS norm of $G$ by\n\n$$\\|G\\|_{2m}=h_{2m}(\\lambda_1(G),\\ldots,\\lambda_n(G))^{1/(2m)}.$$\n\nShow that the cycle $C_n$ and the complete graph $K_n$ are connected and regular, and that every connected regular simple graph $G$ on $n$ vertices satisfies\n\n$$\\|C_n\\|_{2m}\\le \\|G\\|_{2m}\\le \\|K_n\\|_{2m}.$$\n\nThus the minimum is $\\|C_n\\|_{2m}$, attained by $C_n$, and the maximum is $\\|K_n\\|_{2m}$, attained by $K_n$.",
+          "title": "Complete homogeneous symmetric norm extrema of connected regular graphs (Chávez et al., Problem 3)",
+          "value": "Identifies the exact minimum and maximum of every positive even CHS norm at fixed order in the connected regular family, where the regular degree may vary."
+        },
+        "zh": {
+          "statement": "设 $n\\ge 3$ 和 $m\\ge 1$ 为整数。对任意具有 $n$ 个顶点的简单图 $G$，记 $\\lambda_1(G),\\ldots,\\lambda_n(G)$ 为其邻接矩阵的实特征值（按重数计），记 $h_{2m}$ 为 $2m$ 次完全齐次对称多项式。定义 $G$ 的 CHS 范数为\n\n$$\\|G\\|_{2m}=h_{2m}(\\lambda_1(G),\\ldots,\\lambda_n(G))^{1/(2m)}.$$\n\n证明循环图 $C_n$ 和完全图 $K_n$ 均为连通正则图，且每个具有 $n$ 个顶点的连通正则简单图 $G$ 均满足\n\n$$\\|C_n\\|_{2m}\\le \\|G\\|_{2m}\\le \\|K_n\\|_{2m}.$$\n\n因此最小值为 $\\|C_n\\|_{2m}$，由 $C_n$ 取到。最大值为 $\\|K_n\\|_{2m}$，由 $K_n$ 取到。",
+          "title": "连通正则图的完全齐次对称范数极值（Chávez 等，问题 3）",
+          "value": "对固定阶数、顶点度数可随图变化的连通正则简单图，给出每个正偶数次数的 CHS 范数的确切最小值和最大值。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Ángel Chávez",
+          "Sarah Fullerton",
+          "Sam LaFortune",
+          "Keyron Linarez",
+          "Nethmin Liyanage",
+          "Justin Son",
+          "Tyler Ting"
+        ],
+        "locator": "§8, Problem 3, p. 15 (PDF p. 15), regular graph branch restricted to connected simple graphs of fixed order.",
+        "path": "README.md",
+        "prior_credit": "Ángel Chávez and coauthors posed Problem 3 and obtained the complete-graph upper endpoint via Theorem 1.11(a) and Propositions 7.1–7.2. TrureTuring's Result.result at the cited commit establishes the attained cycle lower endpoint and the attained complete-graph upper endpoint for the fixed-order family with ordinary connectedness.",
+        "revision": "268d2e9df3245a63473f185d845a59b3719118a2",
+        "sha256": "dcca479271af3c66ac078ec27a32c5235c72c3caf49cf04230f549688694e43d"
+      },
+      "state": "preparing",
+      "target_digest": "00b8c480fa40dd643797459005929b4424afe48baf65bfc834227e9838dbdf16"
+    }
+  }
 }
