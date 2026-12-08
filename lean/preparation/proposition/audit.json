@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "n = 3 and m = 1 are included. At n = 3, C₃ = K₃. Orders below three and degree zero are outside the registered family.",
+      "clause": "order-and-even-degree",
+      "conclusion": "Both attainment and every comparison are proved for each such pair.",
+      "definitions": "Fin n labels a vertex set of cardinality n. The norm degree is 2m.",
+      "dependencies": "Theorem 1.4 and the graph-norm paragraph give the positive even-degree range. The fixed-order condition is the setting of Theorem 1.11.",
+      "hypotheses": "The natural-number bounds encode the positive integer ranges in the manuscript.",
+      "nonvacuity": "n = 3 and m = 1 are admissible, and both endpoints are members for every admissible n.",
+      "quantifiers": "For every pair n and m, use a common order n and degree 2m throughout.",
+      "scope_and_credit": "Problem 3 poses a family-extremum question. The explicit order cutoff and the choice of ordinary connectedness specify the registered regular subproblem.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At m = 1 the squared norm is the edge count by Proposition 5.14(a). A real adjacency matrix with zero eigenvalues still fits the definition.",
+      "clause": "adjacency-chs-norm",
+      "conclusion": "The Lean value is the real 2m-th root of the same symmetric polynomial appearing in the frozen statement.",
+      "definitions": "The symmetric real adjacency matrix has n real Hermitian eigenvalues counted with multiplicity. MvPolynomial.hsymm is the complete homogeneous polynomial and the real exponent is 1/d.",
+      "dependencies": "arXiv:2311.04689v3, §1.1, Theorem 1.4 and the graph-norm paragraph, pp. 2–3. Mathlib supplies the Hermitian spectrum and symmetric polynomial.",
+      "hypotheses": "SimpleGraph gives symmetric adjacency and excludes loops. The invoked norm degrees are at least two and even.",
+      "nonvacuity": "The complete and cycle graphs have real spectra and the CHS expression is defined for both.",
+      "quantifiers": "The definition applies to every graph on Fin n. The target uses d = 2m at every occurrence.",
+      "scope_and_credit": "The formula in the original paper specializes to the adjacency matrix of a simple graph. The manuscript credits all seven v3 byline authors.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Both graphs are triangle graphs at order three. For larger n the degrees are 2 and n−1.",
+      "clause": "attainment",
+      "conclusion": "Each of Cₙ and Kₙ satisfies both family predicates and can attain the corresponding bound.",
+      "definitions": "cycleGraph n is Cₙ and the top simple graph on Fin n is Kₙ. Connected means existence of walks between vertices.",
+      "dependencies": "The fixed upstream Result.result constructs connectedness and degrees 2 and n−1 explicitly.",
+      "hypotheses": "The order bound gives the cycle its degree two and makes the vertex set nonempty.",
+      "nonvacuity": "These witnesses give an inhabited family at each admissible order.",
+      "quantifiers": "Both witnesses are given at every admissible n and used at every admissible m.",
+      "scope_and_credit": "The endpoints answer the selected connected regular subproblem. No equality classification is needed to identify the extrema.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At m = 1 the squared norm is |E(G)| = nr/2, with 2 ≤ r ≤ n−1. The no-isolated-vertex convention admits 2K₂, which has squared norm two at n = 4, below the squared norm four of C₄.",
+      "clause": "universal-extrema",
+      "conclusion": "Cₙ gives the lower bound and Kₙ gives the upper bound. The separate membership clause gives attainment.",
+      "definitions": "After relabeling onto Fin n, every finite undirected simple graph of order n is represented. Adjacency eigenvalues and the CHS norm are invariant under that relabeling.",
+      "dependencies": "Theorem 1.11(a) and Propositions 7.1–7.2 give the complete-graph upper bound. The fixed TrureTuring result supplies the cycle lower bound through the comparisons for regular degrees 2, 3 and at least 4.",
+      "hypotheses": "G is ordinarily connected and all its vertices have a common degree. The common degree may vary across the family.",
+      "nonvacuity": "Cₙ and Kₙ can each be substituted for G, so the inequalities give an exact minimum and maximum.",
+      "quantifiers": "Every graph of the same order is tested under connectedness and an existential regular degree, at the same even norm degree.",
+      "scope_and_credit": "Chávez and coauthors posed Problem 3 and proved the complete-graph upper bound. The pinned TrureTuring result proves both attained endpoints for the stated connected regular family.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "4f874c0912bf825f18b034d62bc752d45cd1e21f735f7f632d131539dbce6045",
+  "repository": "lean4human/L4H-20261208-103834-5C7B-ChavezConnectedRegularCHSNormExtrema",
+  "reviewer_operation": "site-review-BMGnv8R7beVK7bNeSju2vBdB2mKgFNs3Xf3ZzuJBWrg",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen manuscript explicitly takes the connected regular subproblem at fixed order. It identifies the full positive even degree range and uses the adjacency CHS norm of Theorem 1.4. The Lean definition, family hypotheses, both bound directions, and attainment agree with the manuscript. In v3 §2 the no-isolated-vertex convention admits the regular graph 2K₂, whose squared degree-two norm is smaller than that of C₄ by Proposition 5.14(a). The ordinary connected restriction is therefore mathematically material and is stated in both the title and the assumptions. Theorem 1.11(a) and Propositions 7.1–7.2 account for the already established upper bound. The TrureTuring declaration at the cited commit answers the entire registered specialization, including the new lower endpoint.",
+  "source_digest": "dcca479271af3c66ac078ec27a32c5235c72c3caf49cf04230f549688694e43d",
+  "target_id": "proposition"
+}
