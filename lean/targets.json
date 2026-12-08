@@ -24,6 +24,30 @@
           "value": "对固定阶数、顶点度数可随图变化的连通正则简单图，给出每个正偶数次数的 CHS 范数的确切最小值和最大值。"
         }
       },
+      "review": {
+        "boundary_cases": "The first admissible cases are n = 3 and m = 1. The graphs C₃ and K₃ coincide. The no-isolated-vertex convention would admit a degree-one matching at even order, and allowing degree zero admits an edgeless graph.",
+        "correspondence": {
+          "conclusion": "Both endpoint graphs belong to the family, and every member's CHS norm lies between their CHS norms.",
+          "correspondence": "The Lean proposition quantifies the same order, exponent and graph family and conjoins attainment with both inequalities. The symmetry of hsymm makes the order of the listed eigenvalues immaterial.",
+          "definitions": "The target evaluates hsymm on the real adjacency eigenvalues and takes the real positive-degree root. The cycle and the top simple graph model the two proposed endpoints.",
+          "hypotheses": "Fix n ≥ 3 and d = 2m ≥ 2. The graph is simple, undirected, regular, and connected by walks. Vertices can be labeled by Fin n.",
+          "reviewer": "site-review-BMGnv8R7beVK7bNeSju2vBdB2mKgFNs3Xf3ZzuJBWrg",
+          "scope": "This is the ordinary connected fixed-order specialization of the regular branch. The original question also names unicyclic and complete multipartite graphs. The broader no-isolated-vertex interpretation permits 2K₂ and changes the lower endpoint.",
+          "source_statement": "Chávez et al., arXiv:2311.04689v3, §8, Problem 3, p. 15, connected regular specialization. The norm is defined in §1.1 and the graph norm paragraph of §1."
+        },
+        "dependencies": "Original arXiv:2311.04689v3, Theorem 1.4, Theorem 1.11(a), Proposition 5.14(a), Propositions 7.1–7.2, and §8 Problem 3. The later proof uses the pinned TrureTuring declaration D5.S3.Combinatorics.Graph.RegularCHS.Result.result.",
+        "domains": "For each n and m the domain is all ordinary connected regular SimpleGraph (Fin n). The degree is existential for each graph.",
+        "evidence": {
+          "audit_sha256": "dfccc859dec002cf61b5bdfa06adec443a347640f9f68f7b54033e026864077d",
+          "owner_pull_request": 1,
+          "proposal_sha256": "4f874c0912bf825f18b034d62bc752d45cd1e21f735f7f632d131539dbce6045"
+        },
+        "nonvacuity": "Cₙ and Kₙ are connected and regular at every admissible order. Their membership gives attainment in the target.",
+        "preparer": "site-publication-268d2e9df3245a63473f185d845a59b3719118a2",
+        "reviewer": "site-review-BMGnv8R7beVK7bNeSju2vBdB2mKgFNs3Xf3ZzuJBWrg",
+        "source_sha256": "dcca479271af3c66ac078ec27a32c5235c72c3caf49cf04230f549688694e43d",
+        "target_digest": "00b8c480fa40dd643797459005929b4424afe48baf65bfc834227e9838dbdf16"
+      },
       "source": {
         "authors": [
           "Ángel Chávez",
@@ -40,7 +64,7 @@
         "revision": "268d2e9df3245a63473f185d845a59b3719118a2",
         "sha256": "dcca479271af3c66ac078ec27a32c5235c72c3caf49cf04230f549688694e43d"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "00b8c480fa40dd643797459005929b4424afe48baf65bfc834227e9838dbdf16"
     }
   }
